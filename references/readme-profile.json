@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 453｜Six-Cell Dissolve: keeps the photograph above and turns its subject into a flat silhouette reversed out of one vivid band, then fractures through hard-edge colour and pixelated degradation into a geometric block. One high-chroma spot colour from the photo's most striking hue sits on a high-key cool pale-grey ground in axial symmetry, weight on the band, a sliver of side margin and empty space outweighing image and text. Justified lines of small text and numbers sit above and below the band. A title from an object or place in the photo sits in overshooting crossed lines, with one archival line like a museum label, any language, Chinese in simplified characters, and no reflective saying. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-453 or asks for a six-frame spot-colour sequence, reversed silhouette band or pixelated dissolve from a photo.",
+  "short_description": "六格消融：把照片主体收成专色横带里的反白剪影，逐格碎成几何色块",
+  "zh-CN": {
+    "name": "六格消融",
+    "tagline": "把照片主体收成专色横带里的反白剪影，再逐格碎成几何色块。",
+    "look": "上半留着原照片：主体的身份、轮廓、姿态和现场的光都在，不往这里加字。下半是高调的冷灰白底，中轴对称，一条几乎横贯的专色横带压在中线，颜色只取照片里最醒目的色相，又纯又亮，和底色反差很强，主体在带里反白成硬边平涂的剪影，逐格像素化碎裂，最后消融成几何色块，整幅冷峻、疏离，带一点悬疑。横带左右只留一线，上方天头留空，空白明显多于图文，其余图文不碰画边，空白处不加任何装饰。横带上下各有一行两端对齐的小字和编号，底部居中用出头交叉的线框圈住标题，标题取照片里的具体物件或地点，下面一行档案式说明，像展签上的字，不写感悟；文字不限语种，用到中文时写简体。",
+    "traits": [
+      "六格反白剪影",
+      "单色专色横带",
+      "像素化碎裂消融",
+      "高调冷灰白底",
+      "出头交叉线框题签"
+    ],
+    "good": [
+      "轮廓清楚、能收成一块剪影的单个主体：一个人、一只猫、一棵树、一只花瓶",
+      "有一块醒目颜色的静物或景物：一瓶果汁、一片叶子、一条走廊",
+      "主体单一、背景可以让开的照片：窗前的侧影、山丘上的树"
+    ],
+    "poor": [
+      "一群人、一整条街，或许多同样抢眼的东西挤在一起",
+      "想保留全部细节、用上好几种颜色，或把下半留成另一张照片",
+      "想在空白处加装饰、写一句感悟，或中文用繁体"
+    ]
+  },
+  "en": {
+    "name": "Six-Cell Dissolve",
+    "tagline": "Turns the subject into a reversed silhouette in one vivid band, then dissolves it into a geometric block.",
+    "look": "The upper half keeps the photograph: identity, outline, pose and the light of the place stay, and no words are added there. The lower half is a high-key cool pale-grey field, axially symmetric, with one nearly full-width band of a single vivid high-chroma colour taken from the most striking hue in the photo, in strong contrast with the ground; inside the band the subject is reversed out as a hard-edge flat silhouette that pixelates, fractures and dissolves into a geometric block, and the page feels cold, detached and suspenseful. Only a sliver of margin remains at either side of the band, the margin above it is left empty, empty space clearly outweighs image and text, every other element stays off the edges, and nothing decorative is added to the empty areas. Above and below the band runs one justified line of small text and numbers; at the bottom centre a title taken from a specific object or place in the photo sits inside a frame of overshooting crossed lines, with one archival line beneath, like the lettering on a museum label, with no reflective saying, in any language, and in simplified characters when the words are Chinese.",
+    "traits": [
+      "Reversed silhouette in one band",
+      "Six-frame pixelated dissolve",
+      "High-key cool pale-grey ground",
+      "Axial symmetry and wide empty space",
+      "Overshooting frame and archive label"
+    ],
+    "good": [
+      "A single subject with a clear outline that can become a silhouette: a person, a cat, a tree, a vase",
+      "A still life or a place with one striking colour: a carafe of juice, a leaf, a corridor",
+      "A photo with one subject and a background that can fall away: a profile at a window, a tree on a hill"
+    ],
+    "poor": [
+      "A crowd, a whole street, or many things competing for attention",
+      "A request to keep every detail, to use several colours, or to leave the lower half as another photograph",
+      "A request to decorate the empty space, to add a reflective saying, or to set Chinese in traditional characters"
+    ]
+  },
+  "ja": {
+    "name": "六コマ溶解",
+    "tagline": "写真の主体を単色の横帯に白抜きのシルエットで収め、コマごとに崩して幾何の面へ溶かします。",
+    "look": "上半分は元の写真のまま、主体の正体と輪郭、姿勢、その場の光を残し、新しい文字は足しません。下半分はハイキーの冷たい灰白を地にし、左右対称に、ほぼ端まで届く鮮やかな単色の横帯を中線へ載せ、色は写真で最も目立つ色相だけを高い彩度で取り、地と強く対比させ、主体はその帯の中で白抜きの硬い平面シルエットになり、コマごとに画素が崩れて砕け、幾何学的な面へ溶けていき、画面は冷たく、距離があり、どこか不穏です。帯の左右は糸ほどの余白だけで、帯の上は空けたまま、余白は図と文字より明らかに多く、ほかの要素は縁に触れず、空いたところに飾りは置きません。帯の上下には両端揃えの小さな文字と番号が一行ずつ入り、下端中央でははみ出す交差線の枠が題を囲み、題は写真の中の具体的な物か場所から取り、その下に記録のような説明を一行添え、展示ラベルのように書き、感想は書かず、言語は問わず、中国語なら簡体字だけにします。",
+    "traits": [
+      "単色帯の白抜きシルエット",
+      "コマごとの画素分解",
+      "ハイキーの冷たい灰白地",
+      "左右対称と広い余白",
+      "はみ出す交差線の題枠"
+    ],
+    "good": [
+      "輪郭がはっきりしてシルエットにできる単体：人、猫、木、花瓶",
+      "目立つ一色がある静物や場所：果汁の瓶、一枚の葉、通路",
+      "主体が一つで背景を外せばよい写真：窓辺の横顔、丘の上の木"
+    ],
+    "poor": [
+      "群衆、通り全体、同じ強さのものがいくつも並ぶ写真",
+      "細部を全部残したい、何色も使いたい、下半分も写真のままにしたい場合",
+      "余白に飾りを足したい、感想の一文を書きたい、中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "여섯 칸 소멸",
+    "tagline": "사진의 주체를 한 색 띠 속 흰 실루엣으로 줄이고, 칸마다 부서뜨려 기하학적 면으로 녹입니다.",
+    "look": "위쪽은 원래 사진으로, 주체의 정체와 윤곽, 자세, 그곳의 빛을 남기고 새 글자는 넣지 않습니다. 아래쪽은 하이키의 차가운 회백을 바닥으로 좌우 대칭을 맞추고, 거의 양끝에 닿는 선명한 단일 색 가로띠를 가운데에 두며, 색은 사진에서 가장 두드러진 색상만 높은 채도로 취해 바닥과 강하게 대비하고, 주체는 띠 안에서 하얗게 비운 단단한 평면 실루엣이 되어 칸마다 픽셀이 무너지며 부서진 뒤 기하학적 면으로 녹아들고, 화면은 차갑고 거리감이 있으며 조금 불안합니다. 띠 좌우에는 실처럼 가는 여백만 두고 띠 위는 비워 두며, 빈자리가 그림과 글보다 분명히 많고, 나머지 요소는 가장자리에 닿지 않으며, 빈곳에는 장식을 더하지 않습니다. 띠 위아래에는 양쪽 끝을 맞춘 작은 글자와 번호가 한 줄씩 놓이고, 아래 가운데에는 끝이 밖으로 빠지는 교차선 틀이 제목을 두르며, 제목은 사진 속 구체적인 물건이나 장소에서 가져오고 그 아래 기록처럼 한 줄이 따르며, 전시 라벨처럼 쓰고 감상은 넣지 않으며, 언어는 가리지 않고 중국어라면 간체만 씁니다.",
+    "traits": [
+      "단일 색 띠의 흰 실루엣",
+      "칸마다 픽셀로 부서짐",
+      "하이키의 차가운 회백",
+      "좌우 대칭과 넓은 여백",
+      "밖으로 빠진 교차선 제목틀"
+    ],
+    "good": [
+      "윤곽이 분명해 실루엣이 되는 하나의 주체: 사람, 고양이, 나무, 꽃병",
+      "눈에 띄는 색이 하나 있는 정물이나 장소: 주스 병, 잎 한 장, 복도",
+      "주체가 하나이고 배경을 비워도 되는 사진: 창가의 옆모습, 언덕 위의 나무"
+    ],
+    "poor": [
+      "여러 사람, 거리 전체, 똑같이 눈에 띄는 것들이 한데 있는 사진",
+      "세부를 다 남기거나, 색을 여러 개 쓰거나, 아래쪽도 사진으로 두고 싶은 경우",
+      "빈곳에 장식을 더하거나, 감상 문을 쓰거나, 중국어를 번체로 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ذوبان الخانات الست",
+    "tagline": "يحوّل عنصر الصورة إلى صورة ظلية مفرّغة داخل شريط بلون واحد، ثم يفتّتها حتى تذوب في كتلة هندسية.",
+    "look": "يبقى النصف العلوي الصورة الأصلية: هوية العنصر ومحيطه ووضعه وضوء المكان، ومن دون كلام مضاف. يصير النصف السفلي أرضية رمادية باردة فاتحة شديدة الإضاءة، متناظرة على المحور، يتوسطها شريط أفقي يكاد يبلغ الطرفين بلون واحد زاهٍ عالي الإشباع مأخوذ من أبرز لون في الصورة، في تباين حاد مع الأرضية، ويُفرَّغ العنصر داخله صورة ظلية مسطحة بحافة قاطعة تتفكك خانة بعد خانة إلى بكسل ثم تذوب في كتلة هندسية، فتبدو الصفحة باردة ومتباعدة وفيها شيء من الترقب. لا يبقى على جانبي الشريط إلا هامش رفيع كالخيط، ويُترك ما فوقه فارغاً، ويغلب الفراغ على الصورة والكتابة، ولا يلمس عنصر آخر حافة العمل، ولا تُضاف زخرفة إلى الفراغ. يجري فوق الشريط وتحته سطر صغير مضبوط الطرفين من كلمات وأرقام، وفي أسفل الوسط يحيط العنوان إطار من خطوط متقاطعة تتجاوز أطرافه، والعنوان اسم شيء أو مكان بعينه في الصورة، وتحته سطر وصفي على طريقة الأرشيف يشبه كتابة بطاقة المتحف، بلا قول تأملي، وبأي لغة، وبالأحرف المبسطة إذا كانت الكتابة صينية.",
+    "traits": [
+      "صورة ظلية مفرّغة في شريط بلون واحد",
+      "تفكك بكسل خانة بعد خانة",
+      "أرضية رمادية باردة فاتحة",
+      "تناظر محوري وفراغ واسع",
+      "إطار متقاطع متجاوز وبطاقة أرشيف"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يمكن أن يصير صورة ظلية: شخص، قطة، شجرة، مزهرية",
+      "طبيعة صامتة أو مكان بلون واحد لافت: قارورة عصير، ورقة، ممر",
+      "صورة بعنصر واحد وخلفية يمكن إخلاؤها: نصف وجه عند نافذة، شجرة على تل"
+    ],
+    "poor": [
+      "حشد أو شارع كامل أو أشياء عديدة تتنافس على الانتباه",
+      "طلب الإبقاء على كل التفاصيل، أو استخدام ألوان عدة، أو ترك النصف السفلي صورة أخرى",
+      "طلب زخرفة الفراغ، أو إضافة قول تأملي، أو كتابة الصينية بالرسم التقليدي"
+    ]
+  }
+}
