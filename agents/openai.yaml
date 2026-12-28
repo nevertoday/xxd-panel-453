@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 453"
-  short_description: "六格消融：把照片主体收成专色横带里的反白剪影，逐格碎成几何色块"
+  short_description: "单色六格带·像素化降解·镜头校准板：把照片主体收成专色横带里的反白剪影，逐格碎成几何色块"
   default_prompt: "Use $xxd-panel-453 to turn my photo into Six-Cell Dissolve artwork."

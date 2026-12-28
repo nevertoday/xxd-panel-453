@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 453｜Six-Cell Dissolve: keeps the photograph above and turns its subject into a flat silhouette reversed out of one vivid band, then fractures through hard-edge colour and pixelated degradation into a geometric block. One high-chroma spot colour from the photo's most striking hue sits on a high-key cool pale-grey ground in axial symmetry, weight on the band, a sliver of side margin and empty space outweighing image and text. Justified lines of small text and numbers sit above and below the band. A title from an object or place in the photo sits in overshooting crossed lines, with one archival line like a museum label, any language, Chinese in simplified characters, and no reflective saying. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-453 or asks for a six-frame spot-colour sequence, reversed silhouette band or pixelated dissolve from a photo.",
-  "short_description": "六格消融：把照片主体收成专色横带里的反白剪影，逐格碎成几何色块",
+  "short_description": "单色六格带·像素化降解·镜头校准板：把照片主体收成专色横带里的反白剪影，逐格碎成几何色块",
   "zh-CN": {
-    "name": "六格消融",
+    "name": "单色六格带·像素化降解·镜头校准板",
+    "old_name": "六格消融",
+    "open": "你想过拍下来的东西慢慢散掉是什么样吗？冷灰白底横着一条单色带，剪影排六格，一格格碎成方块。",
+    "points": [
+      {
+        "title": "六格越往右越轻",
+        "text": "池边垂柳那张，原照片的绿枝垂得又厚又密。放进亮绿横带，头一格留着细密轮廓，往右碎成白方块。左边密实压住分量，往右越散越轻，落差就拉开了。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "大字写着吊桥，偏不提人",
+        "text": "森林吊桥那张，红线笔直冷硬，框得像一份现场记录。红带里碎掉的是戴帽女子，底框却写着「吊桥」。底框下的小字也列着木板和铁链。字把人撇成过客，人散了，留住的还是桥。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "六格里最要紧的是头一格：留得够清楚，后面碎成什么样都认得出来。眼睛记住了开头，会自己替方块往回拼。想换花样就倒着排，从一堆方块开始，最后一格才露出是谁。",
+    "trick_prompt": "冷灰白底，高纯专色横带内主体反白排六格，硬边平涂并逐格像素化碎成方块；上下配编号，底部交叉线框圈标题，上方留空。",
+    "when": "只有一个主体时用：荒原独行者、水边苍鹭，或者雪地狐狸。",
     "tagline": "把照片主体收成专色横带里的反白剪影，再逐格碎成几何色块。",
     "look": "上半留着原照片：主体的身份、轮廓、姿态和现场的光都在，不往这里加字。下半是高调的冷灰白底，中轴对称，一条几乎横贯的专色横带压在中线，颜色只取照片里最醒目的色相，又纯又亮，和底色反差很强，主体在带里反白成硬边平涂的剪影，逐格像素化碎裂，最后消融成几何色块，整幅冷峻、疏离，带一点悬疑。横带左右只留一线，上方天头留空，空白明显多于图文，其余图文不碰画边，空白处不加任何装饰。横带上下各有一行两端对齐的小字和编号，底部居中用出头交叉的线框圈住标题，标题取照片里的具体物件或地点，下面一行档案式说明，像展签上的字，不写感悟；文字不限语种，用到中文时写简体。",
     "traits": [
